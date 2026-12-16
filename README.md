@@ -47,7 +47,7 @@ rosys-calculator/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone 
    ```
 
 2. Navigate to the project directory:
